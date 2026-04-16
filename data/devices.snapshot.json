@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a9575d72-1a08-4aeb-aff5-cddc7b922c40",
+    "userId": "0e41bee4-6919-4712-9e27-85c119ba5aa8",
+    "name": "MacBook Pro",
+    "type": "laptop",
+    "serialNumber": "SN-LAPTOP-001",
+    "status": "active"
+  },
+  {
+    "id": "e99e6f8a-23ac-42d9-981c-b296b46e45a1",
+    "userId": "0e41bee4-6919-4712-9e27-85c119ba5aa8",
+    "name": "iPhone 15",
+    "type": "smartphone",
+    "serialNumber": "SN-PHONE-001",
+    "status": "active"
+  },
+  {
+    "id": "3654c533-edf9-4519-9221-76f125a6b3e6",
+    "userId": "9f0b9d14-533e-4533-9159-8e7bb09c417f",
+    "name": "Work Phone",
+    "type": "smartphone",
+    "serialNumber": "SN-WORK-PHO-001",
+    "status": "active"
+  }
+]

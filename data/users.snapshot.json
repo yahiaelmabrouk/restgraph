@@ -1,0 +1,38 @@
+[
+  {
+    "id": "9f0b9d14-533e-4533-9159-8e7bb09c417f",
+    "name": "Tech Admin",
+    "email": "admin@techcorp.com",
+    "password": "admin2024"
+  },
+  {
+    "id": "2300fe4f-47ab-4110-925c-abd85f0d3760",
+    "name": "Ali Ben Salah",
+    "email": "ali@example.com",
+    "password": "123456"
+  },
+  {
+    "id": "3f8fe4e6-9ef4-4075-868d-9f4567c32aa1",
+    "name": "Amira",
+    "email": "amira@example.com",
+    "password": "abc123"
+  },
+  {
+    "id": "0e41bee4-6919-4712-9e27-85c119ba5aa8",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "password": "securepass456"
+  },
+  {
+    "id": "444bda40-df50-465f-9842-a4c12021cabf",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "password": "password123"
+  },
+  {
+    "id": "e4b46711-9e01-4bbb-ad32-f3aeab7d586a",
+    "name": "Test",
+    "email": "test@test.com",
+    "password": "test"
+  }
+]
